@@ -1,0 +1,37 @@
+{
+  "project_id": "cs-project-5r61jvfk",
+  "rules": {
+    "version": "2",
+    "collections": [
+      {
+        "name": "users",
+        "match_path": "/users/{userId}",
+        "description": "User profiles and top-level user data.",
+        "access": {
+          "read": "request.auth != null && request.auth.uid == userId",
+          "write": "request.auth != null && request.auth.uid == userId"
+        },
+        "subcollections": [
+          {
+            "name": "entries",
+            "match_path": "/users/{userId}/entries/{entryId}",
+            "description": "Journal entries and reflections belonging to a user.",
+            "access": {
+              "read": "request.auth != null && request.auth.uid == userId",
+              "write": "request.auth != null && request.auth.uid == userId"
+            }
+          },
+          {
+            "name": "events",
+            "match_path": "/users/{userId}/events/{eventId}",
+            "description": "Planner events belonging to a user.",
+            "access": {
+              "read": "request.auth != null && request.auth.uid == userId",
+              "write": "request.auth != null && request.auth.uid == userId"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service-account*.json
+*credentials*.json
+
+# Temporary files
+*.log
+*.swp
+*.swo
+*.tmp
+.DS_Store
+
+# Local development and test artifacts
+fix_*
+patch_*
+update_*
+wait-*.js
+test-*.js
+test-*.txt
+*.mp3
+*.wav
+*.webm
+combined.*
+
+# IDE files
+.vscode/
+.idea/
+wait*.js

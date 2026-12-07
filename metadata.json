@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Journal",
+  "description": "A user-authenticated web application that uses the Gemini API and Firestore for AI-guided journaling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
